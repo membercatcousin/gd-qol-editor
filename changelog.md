@@ -1,3 +1,11 @@
+# v0.2.4-beta
+
+- Added more motds.
+- Fixed an issue where right click to delete feature was still enabled when Tinker's "Enable Right Click Dragging" enabled.
+- Updated minimum SillyAPI version to v3.4.0.
+- Updated minimum editor touch API version to v1.0.0-beta.12.
+- Updated minimum alpha's ui utils version to v1.5.0-beta.5.
+
 # v0.2.3-beta
 
 - Made settings look prettier.
