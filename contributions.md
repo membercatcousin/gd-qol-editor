@@ -1,0 +1,5 @@
+- NO AI ALLOWED AT ALL.!!! If you use AI for a PR/Issue you WILL be perma banned from ever participating on this repo.
+- Do not harrass any of the contributors or maintainers to add a feature to this mod and doing so will make sure that feature NEVER sees the light of day.
+- Your pull request will be closed and refused IMMEDIATLY if it fails github CI, so fix your shit.
+- Test your damn code we do not need buggy code in this repo.
+- PLEASE don't touch `CMakeLists.txt`, there is almost ZERO REASONS to touch it AT ALL.
