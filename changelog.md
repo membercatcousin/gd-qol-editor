@@ -1,10 +1,19 @@
+# v0.2.5-beta
+
+- Added more motds.
+- Updated minimum SillyAPI version to v3.5.0.
+- Updated minimum geode version to v6.1.0.
+- Updated minimum alpha's ui pack version to v1.5.1.
+
+i kinda just did this update as procrastination i'm not even hiding it at this point...
+
 # v0.2.4-beta
 
 - Added more motds.
 - Fixed an issue where right click to delete feature was still enabled when Tinker's "Enable Right Click Dragging" enabled.
 - Updated minimum SillyAPI version to v3.4.0.
 - Updated minimum editor touch API version to v1.0.0-beta.12.
-- Updated minimum alpha's ui utils version to v1.5.0-beta.5.
+- Updated minimum alpha's ui pack version to v1.5.0-beta.5.
 
 # v0.2.3-beta
 
